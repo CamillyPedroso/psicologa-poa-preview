@@ -437,3 +437,9 @@ section { padding: clamp(3rem, 6vw, 5.5rem) 0; }
 .trust-strip svg { width: 18px; height: 18px; color: var(--accent-2); }
 
 
+
+/* ---- Ajuste de ícones (topo + rodapé) ---- */
+.nav-cta { display: inline-flex !important; align-items: center; justify-content: center; gap: .45rem; white-space: nowrap; }
+.nav-cta svg { width: 18px; height: 18px; flex: none; }
+.footer-grid p:has(> svg) { display: flex; align-items: flex-start; gap: .6rem; }
+.footer-grid p > svg { width: 17px; height: 17px; flex: none; margin-top: .2rem; color: #9DB5A8; }
